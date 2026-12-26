@@ -11,11 +11,13 @@ jobs:
           cat > sim.sh <<'S'
           apt-get update -qq >/dev/null; apt-get install -y -qq imagemagick x11-apps openssl >/dev/null 2>&1
           openssl genrsa -out /tmp/k.pem 4096 2>/dev/null; openssl pkcs8 -topk8 -inform PEM -outform DER -nocrypt -in /tmp/k.pem -out /tmp/k.der
+          sed -i 's/var goal = info.stepGoal;/var goal = 8000; steps = mFrame * 40;/; s/mAsleep = true;/mAsleep = false; return;/' source/OudEnNieuwView.mc
           monkeyc -f monkey.jungle -y /tmp/k.der -d fr265 -o /tmp/a.prg | tail -1
           Xvfb :1 -screen 0 1280x1024x24 & export DISPLAY=:1; sleep 2
           (simulator || connectiq) >/tmp/sim.log 2>&1 & sleep 10
-          timeout 45 monkeydo /tmp/a.prg fr265 >/tmp/run.log 2>&1 & sleep 25
-          import -window root /tmp/s.png; convert /tmp/s.png -trim -resize 900x900\> -quality 70 /tmp/s.jpg
+          timeout 75 monkeydo /tmp/a.prg fr265 >/tmp/run.log 2>&1 &
+          for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20; do sleep 2.5; import -window root /tmp/s$i.png; convert /tmp/s$i.png -trim +repage -gravity center -crop 460x460+0+0 +repage /tmp/c$i.png; done
+          montage /tmp/c*.png -tile 5x -geometry 300x300+2+2 -quality 75 /tmp/s.jpg
           sleep 22; echo RUNLOG; cat /tmp/run.log; echo SIMLOG; tail -15 /tmp/sim.log
           echo IMGSTART; base64 -w 2000 /tmp/s.jpg; echo IMGEND
           S
