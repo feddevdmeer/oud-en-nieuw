@@ -1,0 +1,22 @@
+name: Simulator check
+on: { push: { branches: [simulator-test] } }
+permissions: { contents: read }
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat > sim.sh <<'S'
+          apt-get update -qq >/dev/null; apt-get install -y -qq imagemagick x11-apps openssl >/dev/null 2>&1
+          openssl genrsa -out /tmp/k.pem 4096 2>/dev/null; openssl pkcs8 -topk8 -inform PEM -outform DER -nocrypt -in /tmp/k.pem -out /tmp/k.der
+          monkeyc -f monkey.jungle -y /tmp/k.der -d fr265 -o /tmp/a.prg | tail -1
+          Xvfb :1 -screen 0 1280x1024x24 & export DISPLAY=:1; sleep 2
+          (simulator || connectiq) >/tmp/sim.log 2>&1 & sleep 10
+          timeout 45 monkeydo /tmp/a.prg fr265 >/tmp/run.log 2>&1 & sleep 25
+          import -window root /tmp/s.png; convert /tmp/s.png -trim -resize 900x900\> -quality 70 /tmp/s.jpg
+          sleep 22; echo RUNLOG; cat /tmp/run.log; echo SIMLOG; tail -15 /tmp/sim.log
+          echo IMGSTART; base64 -w 2000 /tmp/s.jpg; echo IMGEND
+          S
+          docker run --rm -v "$PWD:/app" -w /app --entrypoint /bin/bash ghcr.io/matco/connectiq-tester:latest sim.sh
