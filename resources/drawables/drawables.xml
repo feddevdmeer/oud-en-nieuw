@@ -1,38 +1,38 @@
 <drawables>
     <bitmap id="LauncherIcon" filename="launcher_icon.png"/>
-    <bitmap id="Bg" filename="bg.png"/>
-    <bitmap id="Plate" filename="plate.png"/>
-    <bitmap id="Plain0" filename="plain0.png"/>
-    <bitmap id="Krent0" filename="krent0.png"/>
-    <bitmap id="Sugar0" filename="sugar0.png"/>
-    <bitmap id="Plain1" filename="plain1.png"/>
-    <bitmap id="Krent1" filename="krent1.png"/>
-    <bitmap id="Sugar1" filename="sugar1.png"/>
-    <bitmap id="Plain2" filename="plain2.png"/>
-    <bitmap id="Krent2" filename="krent2.png"/>
-    <bitmap id="Sugar2" filename="sugar2.png"/>
-    <bitmap id="Wine" filename="wine.png"/>
-    <bitmap id="Glass" filename="glass.png"/>
-    <bitmap id="D0" filename="d0.png"/>
-    <bitmap id="N0" filename="n0.png"/>
-    <bitmap id="D1" filename="d1.png"/>
-    <bitmap id="N1" filename="n1.png"/>
-    <bitmap id="D2" filename="d2.png"/>
-    <bitmap id="N2" filename="n2.png"/>
-    <bitmap id="D3" filename="d3.png"/>
-    <bitmap id="N3" filename="n3.png"/>
-    <bitmap id="D4" filename="d4.png"/>
-    <bitmap id="N4" filename="n4.png"/>
-    <bitmap id="D5" filename="d5.png"/>
-    <bitmap id="N5" filename="n5.png"/>
-    <bitmap id="D6" filename="d6.png"/>
-    <bitmap id="N6" filename="n6.png"/>
-    <bitmap id="D7" filename="d7.png"/>
-    <bitmap id="N7" filename="n7.png"/>
-    <bitmap id="D8" filename="d8.png"/>
-    <bitmap id="N8" filename="n8.png"/>
-    <bitmap id="D9" filename="d9.png"/>
-    <bitmap id="N9" filename="n9.png"/>
-    <bitmap id="DColon" filename="dcolon.png"/>
-    <bitmap id="NColon" filename="ncolon.png"/>
+    <bitmap packingFormat="png" id="Bg" filename="bg.png"/>
+    <bitmap packingFormat="png" id="Plate" filename="plate.png"/>
+    <bitmap packingFormat="png" id="Plain0" filename="plain0.png"/>
+    <bitmap packingFormat="png" id="Krent0" filename="krent0.png"/>
+    <bitmap packingFormat="png" id="Sugar0" filename="sugar0.png"/>
+    <bitmap packingFormat="png" id="Plain1" filename="plain1.png"/>
+    <bitmap packingFormat="png" id="Krent1" filename="krent1.png"/>
+    <bitmap packingFormat="png" id="Sugar1" filename="sugar1.png"/>
+    <bitmap packingFormat="png" id="Plain2" filename="plain2.png"/>
+    <bitmap packingFormat="png" id="Krent2" filename="krent2.png"/>
+    <bitmap packingFormat="png" id="Sugar2" filename="sugar2.png"/>
+    <bitmap packingFormat="png" id="Wine" filename="wine.png"/>
+    <bitmap packingFormat="png" id="Glass" filename="glass.png"/>
+    <bitmap packingFormat="png" id="D0" filename="d0.png"/>
+    <bitmap packingFormat="png" id="N0" filename="n0.png"/>
+    <bitmap packingFormat="png" id="D1" filename="d1.png"/>
+    <bitmap packingFormat="png" id="N1" filename="n1.png"/>
+    <bitmap packingFormat="png" id="D2" filename="d2.png"/>
+    <bitmap packingFormat="png" id="N2" filename="n2.png"/>
+    <bitmap packingFormat="png" id="D3" filename="d3.png"/>
+    <bitmap packingFormat="png" id="N3" filename="n3.png"/>
+    <bitmap packingFormat="png" id="D4" filename="d4.png"/>
+    <bitmap packingFormat="png" id="N4" filename="n4.png"/>
+    <bitmap packingFormat="png" id="D5" filename="d5.png"/>
+    <bitmap packingFormat="png" id="N5" filename="n5.png"/>
+    <bitmap packingFormat="png" id="D6" filename="d6.png"/>
+    <bitmap packingFormat="png" id="N6" filename="n6.png"/>
+    <bitmap packingFormat="png" id="D7" filename="d7.png"/>
+    <bitmap packingFormat="png" id="N7" filename="n7.png"/>
+    <bitmap packingFormat="png" id="D8" filename="d8.png"/>
+    <bitmap packingFormat="png" id="N8" filename="n8.png"/>
+    <bitmap packingFormat="png" id="D9" filename="d9.png"/>
+    <bitmap packingFormat="png" id="N9" filename="n9.png"/>
+    <bitmap packingFormat="png" id="DColon" filename="dcolon.png"/>
+    <bitmap packingFormat="png" id="NColon" filename="ncolon.png"/>
 </drawables>
